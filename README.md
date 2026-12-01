@@ -72,35 +72,3 @@ In this open-source flow the BEC-1 design uses fewer cells and has better setup 
 while its post-layout area and power are about 1% higher than the regular design.
 The difference is small because synthesis optimizes both architectures and the
 registers and clock tree are identical in both.
-
-## BEC-1 vs Regular comparison (sky130A, 10 ns clock, OpenLane 2)
-
-| Metric | BEC-1 | Regular |
-|---|---|---|
-| Cell instances | 364 | 374 |
-| Cell area (um^2) | 2517.4 | 2498.7 |
-| Setup slack (ns) | 4.86 | 3.25 |
-| Hold slack (ns) | 0.121 | 0.115 |
-| Total power (mW) | 0.5146 | 0.5068 |
-| DRC / LVS / antenna errors | 0 / 0 / 0 | 0 / 0 / 0 |
-
-In this open-source flow the BEC-1 design uses fewer cells and has better setup timing,
-while its post-layout area and power are about 1% higher than the regular design.
-The difference is small because synthesis optimizes both architectures and the
-registers and clock tree are identical in both.
-
-## BEC-1 vs Regular comparison (sky130A, 10 ns clock, OpenLane 2)
-
-| Metric | BEC-1 | Regular |
-|---|---|---|
-| Cell instances | 364 | 374 |
-| Cell area (um^2) | 2517.4 | 2498.7 |
-| Setup slack (ns) | 4.86 | 3.25 |
-| Hold slack (ns) | 0.121 | 0.115 |
-| Total power (mW) | 0.5146 | 0.5068 |
-| DRC / LVS / antenna errors | 0 / 0 / 0 | 0 / 0 / 0 |
-
-In this open-source flow the BEC-1 design uses fewer cells and has better setup timing,
-while its post-layout area and power are about 1% higher than the regular design.
-The difference is small because synthesis optimizes both architectures and the
-registers and clock tree are identical in both.
