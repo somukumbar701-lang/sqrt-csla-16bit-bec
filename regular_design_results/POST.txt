@@ -1,0 +1,4 @@
+Completed my RTL to GDSII flow for sqrt_csla_16bit_regular using a fully open-source toolchain:
+Icarus Verilog + GTKWave for simulation, Yosys for synthesis, OpenLane (OpenROAD, TritonRoute, OpenSTA) for physical design, and Magic + Netgen + KLayout for DRC, LVS and layout, on the SkyWater sky130 130 nm PDK.
+Result: GDSII generated with DRC clean, LVS passed and antenna check passed.
+#VLSI #OpenSource #RISCV #OpenLane #sky130 #Verilog #ASIC #EDA

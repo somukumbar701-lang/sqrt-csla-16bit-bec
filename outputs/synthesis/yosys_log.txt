@@ -1,0 +1,868 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `synth.ys' --
+
+1. Executing Verilog-2005 frontend: src/common_cells.v
+Parsing Verilog input from `src/common_cells.v' to AST representation.
+Generating RTLIL representation for module `\full_adder'.
+Generating RTLIL representation for module `\rca_n'.
+Generating RTLIL representation for module `\mux2to1_n'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: src/sqrt_csla_16bit_bec.v
+Parsing Verilog input from `src/sqrt_csla_16bit_bec.v' to AST representation.
+Generating RTLIL representation for module `\bec3'.
+Generating RTLIL representation for module `\bec4'.
+Generating RTLIL representation for module `\bec5'.
+Generating RTLIL representation for module `\bec6'.
+Generating RTLIL representation for module `\sqrt_csla_16bit_bec'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: src/sqrt_csla_16bit_regular.v
+Parsing Verilog input from `src/sqrt_csla_16bit_regular.v' to AST representation.
+Generating RTLIL representation for module `\sqrt_csla_16bit_regular'.
+Successfully finished Verilog frontend.
+
+4. Executing SYNTH pass.
+
+4.1. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1.1. Analyzing design hierarchy..
+Top module:  \sqrt_csla_16bit_bec
+Used module:     \mux2to1_n
+Used module:     \bec6
+Used module:     \rca_n
+Used module:         \full_adder
+Used module:     \bec5
+Used module:     \bec4
+Used module:     \bec3
+Parameter 1 (\N) = 6
+
+4.1.2. Executing AST frontend in derive mode using pre-parsed AST for module `\mux2to1_n'.
+Parameter 1 (\N) = 6
+Generating RTLIL representation for module `$paramod\mux2to1_n\N=s32'00000000000000000000000000000110'.
+Parameter 1 (\N) = 5
+
+4.1.3. Executing AST frontend in derive mode using pre-parsed AST for module `\rca_n'.
+Parameter 1 (\N) = 5
+Generating RTLIL representation for module `$paramod\rca_n\N=s32'00000000000000000000000000000101'.
+Parameter 1 (\N) = 5
+
+4.1.4. Executing AST frontend in derive mode using pre-parsed AST for module `\mux2to1_n'.
+Parameter 1 (\N) = 5
+Generating RTLIL representation for module `$paramod\mux2to1_n\N=s32'00000000000000000000000000000101'.
+Parameter 1 (\N) = 4
+
+4.1.5. Executing AST frontend in derive mode using pre-parsed AST for module `\rca_n'.
+Parameter 1 (\N) = 4
+Generating RTLIL representation for module `$paramod\rca_n\N=s32'00000000000000000000000000000100'.
+Parameter 1 (\N) = 4
+
+4.1.6. Executing AST frontend in derive mode using pre-parsed AST for module `\mux2to1_n'.
+Parameter 1 (\N) = 4
+Generating RTLIL representation for module `$paramod\mux2to1_n\N=s32'00000000000000000000000000000100'.
+Parameter 1 (\N) = 3
+
+4.1.7. Executing AST frontend in derive mode using pre-parsed AST for module `\rca_n'.
+Parameter 1 (\N) = 3
+Generating RTLIL representation for module `$paramod\rca_n\N=s32'00000000000000000000000000000011'.
+Parameter 1 (\N) = 3
+
+4.1.8. Executing AST frontend in derive mode using pre-parsed AST for module `\mux2to1_n'.
+Parameter 1 (\N) = 3
+Generating RTLIL representation for module `$paramod\mux2to1_n\N=s32'00000000000000000000000000000011'.
+Parameter 1 (\N) = 2
+
+4.1.9. Executing AST frontend in derive mode using pre-parsed AST for module `\rca_n'.
+Parameter 1 (\N) = 2
+Generating RTLIL representation for module `$paramod\rca_n\N=s32'00000000000000000000000000000010'.
+Parameter 1 (\N) = 2
+Found cached RTLIL representation for module `$paramod\rca_n\N=s32'00000000000000000000000000000010'.
+
+4.1.10. Analyzing design hierarchy..
+Top module:  \sqrt_csla_16bit_bec
+Used module:     $paramod\mux2to1_n\N=s32'00000000000000000000000000000110
+Used module:     \bec6
+Used module:     $paramod\rca_n\N=s32'00000000000000000000000000000101
+Used module:         \full_adder
+Used module:     $paramod\mux2to1_n\N=s32'00000000000000000000000000000101
+Used module:     \bec5
+Used module:     $paramod\rca_n\N=s32'00000000000000000000000000000100
+Used module:     $paramod\mux2to1_n\N=s32'00000000000000000000000000000100
+Used module:     \bec4
+Used module:     $paramod\rca_n\N=s32'00000000000000000000000000000011
+Used module:     $paramod\mux2to1_n\N=s32'00000000000000000000000000000011
+Used module:     \bec3
+Used module:     $paramod\rca_n\N=s32'00000000000000000000000000000010
+
+4.1.11. Analyzing design hierarchy..
+Top module:  \sqrt_csla_16bit_bec
+Used module:     $paramod\mux2to1_n\N=s32'00000000000000000000000000000110
+Used module:     \bec6
+Used module:     $paramod\rca_n\N=s32'00000000000000000000000000000101
+Used module:         \full_adder
+Used module:     $paramod\mux2to1_n\N=s32'00000000000000000000000000000101
+Used module:     \bec5
+Used module:     $paramod\rca_n\N=s32'00000000000000000000000000000100
+Used module:     $paramod\mux2to1_n\N=s32'00000000000000000000000000000100
+Used module:     \bec4
+Used module:     $paramod\rca_n\N=s32'00000000000000000000000000000011
+Used module:     $paramod\mux2to1_n\N=s32'00000000000000000000000000000011
+Used module:     \bec3
+Used module:     $paramod\rca_n\N=s32'00000000000000000000000000000010
+Removing unused module `\sqrt_csla_16bit_regular'.
+Removing unused module `\mux2to1_n'.
+Removing unused module `\rca_n'.
+Removed 3 unused modules.
+
+4.2. Executing PROC pass (convert processes to netlists).
+
+4.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$src/sqrt_csla_16bit_bec.v:95$48 in module sqrt_csla_16bit_bec.
+Marked 1 switch rules as full_case in process $proc$src/sqrt_csla_16bit_bec.v:51$47 in module sqrt_csla_16bit_bec.
+Removed a total of 0 dead cases.
+
+4.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 5 redundant assignments.
+Promoted 0 assignments to connections.
+
+4.2.4. Executing PROC_INIT pass (extract init attributes).
+
+4.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~2 debug messages>
+
+4.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\sqrt_csla_16bit_bec.$proc$src/sqrt_csla_16bit_bec.v:95$48'.
+     1/2: $0\cout[0:0]
+     2/2: $0\sum[15:0]
+Creating decoders for process `\sqrt_csla_16bit_bec.$proc$src/sqrt_csla_16bit_bec.v:51$47'.
+     1/3: $0\cin_r[0:0]
+     2/3: $0\b_r[15:0]
+     3/3: $0\a_r[15:0]
+
+4.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+4.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\sqrt_csla_16bit_bec.\sum' using process `\sqrt_csla_16bit_bec.$proc$src/sqrt_csla_16bit_bec.v:95$48'.
+  created $dff cell `$procdff$70' with positive edge clock.
+Creating register for signal `\sqrt_csla_16bit_bec.\cout' using process `\sqrt_csla_16bit_bec.$proc$src/sqrt_csla_16bit_bec.v:95$48'.
+  created $dff cell `$procdff$71' with positive edge clock.
+Creating register for signal `\sqrt_csla_16bit_bec.\a_r' using process `\sqrt_csla_16bit_bec.$proc$src/sqrt_csla_16bit_bec.v:51$47'.
+  created $dff cell `$procdff$72' with positive edge clock.
+Creating register for signal `\sqrt_csla_16bit_bec.\b_r' using process `\sqrt_csla_16bit_bec.$proc$src/sqrt_csla_16bit_bec.v:51$47'.
+  created $dff cell `$procdff$73' with positive edge clock.
+Creating register for signal `\sqrt_csla_16bit_bec.\cin_r' using process `\sqrt_csla_16bit_bec.$proc$src/sqrt_csla_16bit_bec.v:51$47'.
+  created $dff cell `$procdff$74' with positive edge clock.
+
+4.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\sqrt_csla_16bit_bec.$proc$src/sqrt_csla_16bit_bec.v:95$48'.
+Removing empty process `sqrt_csla_16bit_bec.$proc$src/sqrt_csla_16bit_bec.v:95$48'.
+Found and cleaned up 1 empty switch in `\sqrt_csla_16bit_bec.$proc$src/sqrt_csla_16bit_bec.v:51$47'.
+Removing empty process `sqrt_csla_16bit_bec.$proc$src/sqrt_csla_16bit_bec.v:51$47'.
+Cleaned up 2 empty switches.
+
+4.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\mux2to1_n\N=s32'00000000000000000000000000000100.
+Optimizing module $paramod\rca_n\N=s32'00000000000000000000000000000100.
+Optimizing module $paramod\mux2to1_n\N=s32'00000000000000000000000000000101.
+Optimizing module $paramod\rca_n\N=s32'00000000000000000000000000000101.
+Optimizing module $paramod\mux2to1_n\N=s32'00000000000000000000000000000110.
+Optimizing module $paramod\rca_n\N=s32'00000000000000000000000000000010.
+Optimizing module sqrt_csla_16bit_bec.
+Optimizing module bec6.
+Optimizing module bec5.
+Optimizing module bec4.
+Optimizing module bec3.
+Optimizing module $paramod\mux2to1_n\N=s32'00000000000000000000000000000011.
+Optimizing module $paramod\rca_n\N=s32'00000000000000000000000000000011.
+Optimizing module full_adder.
+
+4.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module $paramod\mux2to1_n\N=s32'00000000000000000000000000000100.
+Deleting now unused module $paramod\rca_n\N=s32'00000000000000000000000000000100.
+Deleting now unused module $paramod\mux2to1_n\N=s32'00000000000000000000000000000101.
+Deleting now unused module $paramod\rca_n\N=s32'00000000000000000000000000000101.
+Deleting now unused module $paramod\mux2to1_n\N=s32'00000000000000000000000000000110.
+Deleting now unused module $paramod\rca_n\N=s32'00000000000000000000000000000010.
+Deleting now unused module bec6.
+Deleting now unused module bec5.
+Deleting now unused module bec4.
+Deleting now unused module bec3.
+Deleting now unused module $paramod\mux2to1_n\N=s32'00000000000000000000000000000011.
+Deleting now unused module $paramod\rca_n\N=s32'00000000000000000000000000000011.
+Deleting now unused module full_adder.
+<suppressed ~27 debug messages>
+
+4.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sqrt_csla_16bit_bec.
+<suppressed ~20 debug messages>
+
+4.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sqrt_csla_16bit_bec..
+Removed 0 unused cells and 84 unused wires.
+<suppressed ~1 debug messages>
+
+4.6. Executing CHECK pass (checking for obvious problems).
+Checking module sqrt_csla_16bit_bec...
+Found and reported 0 problems.
+
+4.7. Executing OPT pass (performing simple optimizations).
+
+4.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sqrt_csla_16bit_bec.
+
+4.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sqrt_csla_16bit_bec'.
+Removed a total of 0 cells.
+
+4.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sqrt_csla_16bit_bec..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~9 debug messages>
+
+4.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sqrt_csla_16bit_bec.
+Performed a total of 0 changes.
+
+4.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sqrt_csla_16bit_bec'.
+Removed a total of 0 cells.
+
+4.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sqrt_csla_16bit_bec..
+
+4.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sqrt_csla_16bit_bec.
+
+4.7.9. Finished OPT passes. (There is nothing left to do.)
+
+4.8. Executing FSM pass (extract and optimize FSM).
+
+4.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+4.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+4.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+4.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sqrt_csla_16bit_bec..
+
+4.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+4.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+4.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+4.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+4.9. Executing OPT pass (performing simple optimizations).
+
+4.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sqrt_csla_16bit_bec.
+
+4.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sqrt_csla_16bit_bec'.
+Removed a total of 0 cells.
+
+4.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sqrt_csla_16bit_bec..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~9 debug messages>
+
+4.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sqrt_csla_16bit_bec.
+Performed a total of 0 changes.
+
+4.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sqrt_csla_16bit_bec'.
+Removed a total of 0 cells.
+
+4.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$74 ($dff) from module sqrt_csla_16bit_bec (D = \cin, Q = \cin_r, rval = 1'0).
+Adding SRST signal on $procdff$73 ($dff) from module sqrt_csla_16bit_bec (D = \b, Q = \b_r, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$72 ($dff) from module sqrt_csla_16bit_bec (D = \a, Q = \a_r, rval = 16'0000000000000000).
+Adding SRST signal on $procdff$71 ($dff) from module sqrt_csla_16bit_bec (D = \u_g5_mux.y [5], Q = \cout, rval = 1'0).
+Adding SRST signal on $procdff$70 ($dff) from module sqrt_csla_16bit_bec (D = { \u_g5_mux.y [4:0] \u_g4_mux.y [3:0] \u_g3_mux.y [2:0] \u_g2_mux.y [1:0] \u_g1.gen_fa[1].u_fa.sum \u_g1.gen_fa[0].u_fa.sum }, Q = \sum, rval = 16'0000000000000000).
+
+4.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sqrt_csla_16bit_bec..
+Removed 5 unused cells and 5 unused wires.
+<suppressed ~6 debug messages>
+
+4.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sqrt_csla_16bit_bec.
+
+4.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sqrt_csla_16bit_bec..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~4 debug messages>
+
+4.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sqrt_csla_16bit_bec.
+Performed a total of 0 changes.
+
+4.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sqrt_csla_16bit_bec'.
+Removed a total of 0 cells.
+
+4.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sqrt_csla_16bit_bec..
+
+4.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sqrt_csla_16bit_bec.
+
+4.9.16. Finished OPT passes. (There is nothing left to do.)
+
+4.10. Executing WREDUCE pass (reducing word size of cells).
+
+4.11. Executing PEEPOPT pass (run peephole optimizers).
+
+4.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sqrt_csla_16bit_bec..
+
+4.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module sqrt_csla_16bit_bec:
+  created 0 $alu and 0 $macc cells.
+
+4.14. Executing SHARE pass (SAT-based resource sharing).
+
+4.15. Executing OPT pass (performing simple optimizations).
+
+4.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sqrt_csla_16bit_bec.
+
+4.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sqrt_csla_16bit_bec'.
+Removed a total of 0 cells.
+
+4.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sqrt_csla_16bit_bec..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~4 debug messages>
+
+4.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sqrt_csla_16bit_bec.
+Performed a total of 0 changes.
+
+4.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sqrt_csla_16bit_bec'.
+Removed a total of 0 cells.
+
+4.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sqrt_csla_16bit_bec..
+
+4.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sqrt_csla_16bit_bec.
+
+4.15.9. Finished OPT passes. (There is nothing left to do.)
+
+4.16. Executing MEMORY pass.
+
+4.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+4.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+4.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+4.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+4.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+4.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sqrt_csla_16bit_bec..
+
+4.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+4.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+4.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sqrt_csla_16bit_bec..
+
+4.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+4.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sqrt_csla_16bit_bec..
+
+4.18. Executing OPT pass (performing simple optimizations).
+
+4.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sqrt_csla_16bit_bec.
+
+4.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sqrt_csla_16bit_bec'.
+Removed a total of 0 cells.
+
+4.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sqrt_csla_16bit_bec..
+
+4.18.5. Finished fast OPT passes.
+
+4.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+4.20. Executing OPT pass (performing simple optimizations).
+
+4.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sqrt_csla_16bit_bec.
+
+4.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sqrt_csla_16bit_bec'.
+Removed a total of 0 cells.
+
+4.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sqrt_csla_16bit_bec..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~4 debug messages>
+
+4.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sqrt_csla_16bit_bec.
+Performed a total of 0 changes.
+
+4.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sqrt_csla_16bit_bec'.
+Removed a total of 0 cells.
+
+4.20.6. Executing OPT_SHARE pass.
+
+4.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sqrt_csla_16bit_bec..
+
+4.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sqrt_csla_16bit_bec.
+
+4.20.10. Finished OPT passes. (There is nothing left to do.)
+
+4.21. Executing TECHMAP pass (map to technology primitives).
+
+4.21.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+4.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $mux.
+No more expansions possible.
+<suppressed ~214 debug messages>
+
+4.22. Executing OPT pass (performing simple optimizations).
+
+4.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sqrt_csla_16bit_bec.
+
+4.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sqrt_csla_16bit_bec'.
+Removed a total of 0 cells.
+
+4.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sqrt_csla_16bit_bec..
+
+4.22.5. Finished fast OPT passes.
+
+4.23. Executing ABC pass (technology mapping using ABC).
+
+4.23.1. Extracting gate netlist of module `\sqrt_csla_16bit_bec' to `<abc-temp-dir>/input.blif'..
+Extracted 148 gates and 181 wires to a netlist network with 33 inputs and 17 outputs.
+
+4.23.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        9
+ABC RESULTS:            ANDNOT cells:       46
+ABC RESULTS:               MUX cells:       14
+ABC RESULTS:              NAND cells:       14
+ABC RESULTS:               NOR cells:        1
+ABC RESULTS:               NOT cells:       10
+ABC RESULTS:                OR cells:       14
+ABC RESULTS:              XNOR cells:       22
+ABC RESULTS:               XOR cells:       24
+ABC RESULTS:        internal signals:      131
+ABC RESULTS:           input signals:       33
+ABC RESULTS:          output signals:       17
+Removing temp directory.
+
+4.24. Executing OPT pass (performing simple optimizations).
+
+4.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sqrt_csla_16bit_bec.
+
+4.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sqrt_csla_16bit_bec'.
+Removed a total of 0 cells.
+
+4.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sqrt_csla_16bit_bec..
+Removed 0 unused cells and 194 unused wires.
+<suppressed ~65 debug messages>
+
+4.24.5. Finished fast OPT passes.
+
+4.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `sqrt_csla_16bit_bec'. Setting top module to sqrt_csla_16bit_bec.
+
+4.25.1. Analyzing design hierarchy..
+Top module:  \sqrt_csla_16bit_bec
+
+4.25.2. Analyzing design hierarchy..
+Top module:  \sqrt_csla_16bit_bec
+Removed 0 unused modules.
+
+4.26. Printing statistics.
+
+=== sqrt_csla_16bit_bec ===
+
+   Number of wires:                235
+   Number of wire bits:            378
+   Number of public wires:          98
+   Number of public wire bits:     241
+   Number of ports:                  7
+   Number of port bits:             52
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                233
+     $_ANDNOT_                      46
+     $_AND_                          9
+     $_MUX_                         14
+     $_NAND_                        14
+     $_NOR_                          1
+     $_NOT_                         10
+     $_OR_                          14
+     $_SDFF_PP0_                    50
+     $_XNOR_                        22
+     $_XOR_                         24
+     $scopeinfo                     29
+
+4.27. Executing CHECK pass (checking for obvious problems).
+Checking module sqrt_csla_16bit_bec...
+Found and reported 0 problems.
+
+5. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_1 (noninv, pins=3, area=20.02) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtn_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_NN0_.
+  cell sky130_fd_sc_hd__dfrtp_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__edfxtp_1 (noninv, pins=4, area=30.03) is a direct match for cell type $_DFFE_PP_.
+  cell sky130_fd_sc_hd__dfbbn_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_NNN_.
+  cell sky130_fd_sc_hd__dfbbp_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_1 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    \sky130_fd_sc_hd__dfrtn_1 _DFF_NN0_ (.CLK_N( C), .D( D), .Q( Q), .RESET_B( R));
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_1 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_2 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    \sky130_fd_sc_hd__edfxtp_1 _DFFE_PP_ (.CLK( C), .D( D), .DE( E), .Q( Q));
+    \sky130_fd_sc_hd__dfbbn_1 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \sky130_fd_sc_hd__dfbbp_1 _DFFSR_PNN_ (.CLK( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+5.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~24 debug messages>
+Mapping DFF cells in module `\sqrt_csla_16bit_bec':
+  mapped 50 $_DFF_P_ cells to \sky130_fd_sc_hd__dfxtp_1 cells.
+
+6. Executing ABC pass (technology mapping using ABC).
+
+6.1. Extracting gate netlist of module `\sqrt_csla_16bit_bec' to `<abc-temp-dir>/input.blif'..
+Extracted 204 gates and 272 wires to a netlist network with 67 inputs and 50 outputs.
+
+6.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /home/appu/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130B/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.08 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__diode_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_8".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_0".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_8".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_bleeder_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__lpflow_inputisolatch_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "/home/appu/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130B/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use).  Time =     0.11 sec
+ABC: Memory =   19.85 MB. Time =     0.11 sec
+ABC: Warning: Detected 9 multi-output gates (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+6.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a21o_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_1 cells:       11
+ABC RESULTS:   sky130_fd_sc_hd__a22oi_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a41o_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__and2_0 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__and3_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__and4_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_isobufsrc_1 cells:       33
+ABC RESULTS:   sky130_fd_sc_hd__maj3_1 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__nand2_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__nand2b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nand3_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor2_1 cells:       15
+ABC RESULTS:   sky130_fd_sc_hd__nor2b_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__nor3_1 cells:        9
+ABC RESULTS:   sky130_fd_sc_hd__nor4b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o21a_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_0 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__o21bai_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_1 cells:       15
+ABC RESULTS:   sky130_fd_sc_hd__xor2_1 cells:        9
+ABC RESULTS:        internal signals:      155
+ABC RESULTS:           input signals:       67
+ABC RESULTS:          output signals:       50
+Removing temp directory.
+
+7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sqrt_csla_16bit_bec..
+Removed 0 unused cells and 263 unused wires.
+<suppressed ~10 debug messages>
+
+8. Printing statistics.
+
+=== sqrt_csla_16bit_bec ===
+
+   Number of wires:                216
+   Number of wire bits:            329
+   Number of public wires:          89
+   Number of public wire bits:     202
+   Number of ports:                  7
+   Number of port bits:             52
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                206
+     $scopeinfo                     29
+     sky130_fd_sc_hd__a21o_1         2
+     sky130_fd_sc_hd__a21oi_1       11
+     sky130_fd_sc_hd__a22oi_1        1
+     sky130_fd_sc_hd__a41o_1         1
+     sky130_fd_sc_hd__and2_0         2
+     sky130_fd_sc_hd__and3_1         3
+     sky130_fd_sc_hd__and4_1         1
+     sky130_fd_sc_hd__dfxtp_1       50
+     sky130_fd_sc_hd__lpflow_isobufsrc_1     33
+     sky130_fd_sc_hd__maj3_1         8
+     sky130_fd_sc_hd__nand2_1        4
+     sky130_fd_sc_hd__nand2b_1       1
+     sky130_fd_sc_hd__nand3_1        1
+     sky130_fd_sc_hd__nor2_1        15
+     sky130_fd_sc_hd__nor2b_1        2
+     sky130_fd_sc_hd__nor3_1         9
+     sky130_fd_sc_hd__nor4b_1        1
+     sky130_fd_sc_hd__o21a_1         2
+     sky130_fd_sc_hd__o21ai_0        3
+     sky130_fd_sc_hd__o21bai_1       3
+     sky130_fd_sc_hd__xnor2_1       15
+     sky130_fd_sc_hd__xor2_1         9
+
+   Area for cell type $scopeinfo is unknown!
+
+   Chip area for module '\sqrt_csla_16bit_bec': 1826.752000
+     of which used for sequential elements: 1000.960000 (54.79%)
+
+9. Executing Verilog backend.
+
+9.1. Executing BMUXMAP pass.
+
+9.2. Executing DEMUXMAP pass.
+Dumping module `\sqrt_csla_16bit_bec'.
+
+End of script. Logfile hash: 89d00a98d0, CPU: user 0.13s system 0.02s, MEM: 42.94 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 62% 2x abc (0 sec), 11% 1x dfflibmap (0 sec), ...

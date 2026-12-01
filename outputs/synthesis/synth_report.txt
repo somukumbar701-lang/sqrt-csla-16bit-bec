@@ -1,0 +1,44 @@
+
+8. Printing statistics.
+
+=== sqrt_csla_16bit_bec ===
+
+   Number of wires:                216
+   Number of wire bits:            329
+   Number of public wires:          89
+   Number of public wire bits:     202
+   Number of ports:                  7
+   Number of port bits:             52
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                206
+     $scopeinfo                     29
+     sky130_fd_sc_hd__a21o_1         2
+     sky130_fd_sc_hd__a21oi_1       11
+     sky130_fd_sc_hd__a22oi_1        1
+     sky130_fd_sc_hd__a41o_1         1
+     sky130_fd_sc_hd__and2_0         2
+     sky130_fd_sc_hd__and3_1         3
+     sky130_fd_sc_hd__and4_1         1
+     sky130_fd_sc_hd__dfxtp_1       50
+     sky130_fd_sc_hd__lpflow_isobufsrc_1     33
+     sky130_fd_sc_hd__maj3_1         8
+     sky130_fd_sc_hd__nand2_1        4
+     sky130_fd_sc_hd__nand2b_1       1
+     sky130_fd_sc_hd__nand3_1        1
+     sky130_fd_sc_hd__nor2_1        15
+     sky130_fd_sc_hd__nor2b_1        2
+     sky130_fd_sc_hd__nor3_1         9
+     sky130_fd_sc_hd__nor4b_1        1
+     sky130_fd_sc_hd__o21a_1         2
+     sky130_fd_sc_hd__o21ai_0        3
+     sky130_fd_sc_hd__o21bai_1       3
+     sky130_fd_sc_hd__xnor2_1       15
+     sky130_fd_sc_hd__xor2_1         9
+
+   Area for cell type $scopeinfo is unknown!
+
+   Chip area for module '\sqrt_csla_16bit_bec': 1826.752000
+     of which used for sequential elements: 1000.960000 (54.79%)
+

@@ -1,0 +1,6 @@
+runs/
+sim
+dump.vcd
+synth.ys
+shot.py
+*.tar.gz
