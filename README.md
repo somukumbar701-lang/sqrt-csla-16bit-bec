@@ -72,3 +72,17 @@ In this open-source flow the BEC-1 design uses fewer cells and has better setup 
 while its post-layout area and power are about 1% higher than the regular design.
 The difference is small because synthesis optimizes both architectures and the
 registers and clock tree are identical in both.
+
+## Detailed PPA comparison (10 ns clock, worst corner max_ss_100C_1v60)
+
+| Metric | BEC-1 | Regular |
+|---|---|---|
+| Worst setup slack (ns) | 4.863 | 3.250 |
+| Worst hold slack (ns) | 0.121 | 0.115 |
+| Estimated critical-path delay (ns) | 5.14 | 6.75 |
+| Total power (uW) | 514.6 | 506.8 |
+| Cell area after layout (um^2) | 2517.4 | 2498.7 |
+| Cell instances | 364 | 374 |
+| Power-delay product (pJ) | 2.64 | 3.42 |
+
+BEC-1 is faster and has fewer cells; its area and power are about 1% higher than the regular design.
